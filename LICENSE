@@ -2,15 +2,6 @@ MIT License
 
 Copyright (c) 2026 Maxime Rivest
 
-The MIT license below covers only the author's original work in this repository
-(the documentation, the reverse-engineering analysis, and the probe/tooling
-source code). It does NOT cover, and the author does not purport to license:
-  - reMarkable's proprietary library `libqsgepaper.so` (not included here);
-  - the short disassembly excerpts under `disasm/`, which are reMarkable's code
-    reproduced as research annotation;
-  - reMarkable's `.eink` waveform data (not included here).
-Those remain the property of their respective owners.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

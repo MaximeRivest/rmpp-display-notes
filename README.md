@@ -73,15 +73,24 @@ reMarkable's code, not the author's, and not licensed by this repo.
 
 ## License
 
-The author's original work (DISPLAY-STACK.md, the probe/tooling *code*, the
-analysis) is released under the **MIT license** (see `LICENSE`).
+The author's original work in this repository — `DISPLAY-STACK.md`, the analysis
+and documentation, and the probe/tooling **source code** — is released under the
+**MIT License** (see `LICENSE`).
 
-NOTE: the disassembly excerpts under `disasm/` and any waveform bytes are
-reMarkable's property — they are **not** the author's to license and are **not**
-covered by the MIT grant; they are included only as short research annotations
-of a library the reader must supply from their own device. If you combine the
-MIT-licensed material here with GPLv3 code such as `asivery/epfb-re`, the
-combined work is governed by GPLv3 (MIT is GPL-compatible).
+**Scope — what MIT does NOT cover.** The MIT grant applies only to the author's
+own work. It does **not** cover, and the author does not purport to license:
 
-*This is a process/authorship record for independent security-research-style
+- reMarkable's proprietary library `libqsgepaper.so` (not included in this repo);
+- the short disassembly excerpts under `disasm/`, which are reMarkable's own code
+  reproduced only as research annotation of a library the reader must supply from
+  a device they own;
+- reMarkable's `.eink` waveform data (not included in this repo).
+
+Those remain the property of their respective owners.
+
+If you combine the MIT-licensed material here with GPLv3 code such as
+[`asivery/epfb-re`](https://github.com/asivery/epfb-re), the combined work is
+governed by GPLv3 (MIT is GPL-compatible).
+
+*This is a process/authorship record for independent, security-research-style
 reverse engineering of hardware the author owns; it is not legal advice.*
